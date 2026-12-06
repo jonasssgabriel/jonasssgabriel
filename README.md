@@ -51,7 +51,6 @@ Sistema interno da SoluCode, hoje em fase de pesquisa e arquitetura: Command Cen
 **Outros trabalhos**
 
 - **RegEx Elite**: aplicação web didática sobre linguagens regulares e expressões regulares, feita em grupo para Linguagens Formais. [Código](https://github.com/jonasssgabriel/ConjuntosRegularesSystem) | [Demo](https://jonasssgabriel.github.io/ConjuntosRegularesSystem/)
-- **PDV Web**: ponto de venda executado no navegador, com impressão térmica em papel de 80 mm e dados no LocalStorage. [Código](https://github.com/jonasssgabriel/pdv-web) | [Demo](https://jonasssgabriel.github.io/pdv-web/)
 - **Aplicação em três camadas com Docker**: frontend em Nginx, API interna e Redis atrás de proxy reverso, com rede isolada. [Código](https://github.com/jonasssgabriel/aplicacao-tres-camadas-docker)
 - **Chat TCP multiusuário**: cliente e servidor em Java com sockets, pool de threads e protocolo em JSON. [Código](https://github.com/jonasssgabriel/chat-tcp-multiusuario)
 - **Classificador de roupas com CNN**: rede neural convolucional com TensorFlow e Keras e interface em Gradio, feita em dupla. [Código](https://github.com/Luckleal/reconhecimento-roupas-cnn)
